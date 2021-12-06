@@ -19,3 +19,7 @@
 - Users should be able to view notes after creation
 - Users should be able to edit a note
 - Users should be able to delete a note
+
+## Search Notes
+
+- Users should be able to search for notes based on key words
